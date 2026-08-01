@@ -314,7 +314,7 @@ footer code {
       <h1>Trading Bot Dashboard<span class="live-dot" aria-label="live" title="System is live"></span></h1>
       <div class="meta">
         <span class="badge">Paper Trading</span>
-        <span>Generated 2026-07-29 12:11:53</span>
+        <span>Generated 2026-08-01 12:12:06</span>
         <span class="sep">·</span>
         <span>Brokerage: <a href="https://app.alpaca.markets/paper/dashboard/overview" target="_blank">Alpaca Paper ↗</a></span>
       </div>
@@ -325,17 +325,17 @@ footer code {
       <div class="grid">
         <div class="card metric hero">
           <span class="label">Equity</span>
-          <span class="value">$98,209.42</span>
-          <span class="sub">Cash: $70,162.55</span>
+          <span class="value">$95,669.14</span>
+          <span class="sub">Cash: $74,742.42</span>
         </div>
         <div class="card metric">
           <span class="label">Day P&amp;L</span>
-          <span class="value neg">−$139.70</span>
-          <span class="sub neg">-0.14%</span>
+          <span class="value neg">−$2.00</span>
+          <span class="sub neg">-0.00%</span>
         </div>
         <div class="card metric">
           <span class="label">Buying Power</span>
-          <span class="value">$345,800.71</span>
+          <span class="value">$350,010.74</span>
           <span class="sub">2× margin on paper</span>
         </div>
         <div class="card metric">
@@ -350,20 +350,20 @@ footer code {
     <details class="section" open>
       <summary><h2>Active Bots</h2></summary>
       <div class="grid">
-        <div class="card bot-card signal-SELL">
+        <div class="card bot-card signal-HOLD">
           <div class="label">SPY-MA
-            <span class="signal-pill signal-SELL">SELL</span>
+            <span class="signal-pill signal-HOLD">HOLD</span>
           </div>
           <div class="style">Trend-following · SPY</div>
           <div class="meta-row"><span>Strategy</span>
             <span class="tooltip-target" data-tooltip="Watches the average price over the last 10 days vs the last 30 days. When the recent average crosses above the longer one, that&#x27;s a sign prices are heating up — so we BUY. When it crosses below, prices are cooling — so we SELL. Works best when markets are trending clearly; struggles when prices bounce around in a range.">ma_crossover<span class="info-icon">ⓘ</span></span>
           </div>
           <div class="meta-row"><span>Schedule</span><span>Mon–Fri 9:32 CDT</span></div>
-          <div class="meta-row"><span>Last run</span><span>2026-07-29 14:32 UTC</span></div>
-          <div class="meta-row"><span>Total ticks logged</span><span>55</span></div>
-          <div class="meta-row"><span>Rolling P&amp;L</span><span><span class="pos">+$8.30</span></span></div>
-          <div class="meta-row"><span>Position cap</span><span>$10,000.00 · #3</span></div>
-          <div class="reason">Strategy says <strong>SELL</strong> because the short-term average just crossed below the long-term, signaling the uptrend is ending.</div>
+          <div class="meta-row"><span>Last run</span><span>2026-07-31 14:32 UTC</span></div>
+          <div class="meta-row"><span>Total ticks logged</span><span>57</span></div>
+          <div class="meta-row"><span>Rolling P&amp;L</span><span><span class="neg">−$36.88</span></span></div>
+          <div class="meta-row"><span>Position cap</span><span>$7,500.00 · #4</span></div>
+          <div class="reason">Strategy says <strong>HOLD</strong> because the market is below its trend — waiting for prices to turn around and cross back up.</div>
         </div>
         
         <div class="card bot-card signal-HOLD">
@@ -375,10 +375,10 @@ footer code {
             <span class="tooltip-target" data-tooltip="Hunts for hidden weakness in a trend. If prices keep making new lows but the momentum behind those lows is fading, that often signals the downtrend is about to reverse — so we BUY. The opposite at tops triggers a SELL. Trades against the obvious move, betting the move is exhausted.">rsi_divergence<span class="info-icon">ⓘ</span></span>
           </div>
           <div class="meta-row"><span>Schedule</span><span>Mon–Fri 9:33 CDT</span></div>
-          <div class="meta-row"><span>Last run</span><span>2026-07-29 14:33 UTC</span></div>
-          <div class="meta-row"><span>Total ticks logged</span><span>55</span></div>
-          <div class="meta-row"><span>Rolling P&amp;L</span><span><span class="neg">−$103.18</span></span></div>
-          <div class="meta-row"><span>Position cap</span><span>$5,000.00 · #5</span></div>
+          <div class="meta-row"><span>Last run</span><span>2026-07-31 14:33 UTC</span></div>
+          <div class="meta-row"><span>Total ticks logged</span><span>57</span></div>
+          <div class="meta-row"><span>Rolling P&amp;L</span><span><span class="pos">+$67.90</span></span></div>
+          <div class="meta-row"><span>Position cap</span><span>$15,000.00 · #2</span></div>
           <div class="reason">Strategy says <strong>HOLD</strong> because price and momentum are moving in sync — no hidden weakness to trade off of.</div>
         </div>
         
@@ -391,27 +391,27 @@ footer code {
             <span class="tooltip-target" data-tooltip="Watches for unusual market calm. When prices stop moving much for a while, the next move is often bigger than normal. We BUY when prices break UP out of the quiet zone, SELL when they break DOWN. Captures explosive moves that follow boredom.">bb_squeeze<span class="info-icon">ⓘ</span></span>
           </div>
           <div class="meta-row"><span>Schedule</span><span>Mon–Fri 9:34 CDT</span></div>
-          <div class="meta-row"><span>Last run</span><span>2026-07-29 14:34 UTC</span></div>
-          <div class="meta-row"><span>Total ticks logged</span><span>56</span></div>
+          <div class="meta-row"><span>Last run</span><span>2026-07-31 14:34 UTC</span></div>
+          <div class="meta-row"><span>Total ticks logged</span><span>58</span></div>
           <div class="meta-row"><span>Rolling P&amp;L</span><span><span class="neutral">+$0.00</span></span></div>
-          <div class="meta-row"><span>Position cap</span><span>$7,500.00 · #4</span></div>
+          <div class="meta-row"><span>Position cap</span><span>$10,000.00 · #3</span></div>
           <div class="reason">Strategy says <strong>HOLD</strong> because the market is in a quiet phase, but hasn&#x27;t broken out of the range yet — watching for direction.</div>
         </div>
         
-        <div class="card bot-card signal-BUY">
+        <div class="card bot-card signal-HOLD">
           <div class="label">DIA-Trend
-            <span class="signal-pill signal-BUY">BUY</span>
+            <span class="signal-pill signal-HOLD">HOLD</span>
           </div>
           <div class="style">Composite · DIA</div>
           <div class="meta-row"><span>Strategy</span>
             <span class="tooltip-target" data-tooltip="Scores the market&#x27;s health from 0 to 100 by checking four things at once: is the price above its short-term trend, above its long-term trend, gaining momentum, and trading above its midpoint. BUY when the score crosses above 75 (broadly bullish). SELL when it crosses below 25 (broadly bearish).">trend_health<span class="info-icon">ⓘ</span></span>
           </div>
           <div class="meta-row"><span>Schedule</span><span>Mon–Fri 9:35 CDT</span></div>
-          <div class="meta-row"><span>Last run</span><span>2026-07-29 14:35 UTC</span></div>
-          <div class="meta-row"><span>Total ticks logged</span><span>56</span></div>
-          <div class="meta-row"><span>Rolling P&amp;L</span><span><span class="pos">+$35.80</span></span></div>
-          <div class="meta-row"><span>Position cap</span><span>$15,000.00 · #2</span></div>
-          <div class="reason">Strategy says <strong>BUY</strong> because the market&#x27;s health score just jumped from 50 to 75, crossing into strongly bullish territory.</div>
+          <div class="meta-row"><span>Last run</span><span>2026-07-31 14:35 UTC</span></div>
+          <div class="meta-row"><span>Total ticks logged</span><span>58</span></div>
+          <div class="meta-row"><span>Rolling P&amp;L</span><span><span class="pos">+$100.49</span></span></div>
+          <div class="meta-row"><span>Position cap</span><span>$20,000.00 · #1</span></div>
+          <div class="reason">Strategy says <strong>HOLD</strong> because the market&#x27;s health score is 50 — no fresh threshold crossing, just watching.</div>
         </div>
         
         <div class="card bot-card signal-HOLD">
@@ -423,27 +423,27 @@ footer code {
             <span class="tooltip-target" data-tooltip="A Claude AI agent watches AAPL hourly during market hours. Each tick it can look at recent price action, today&#x27;s intraday moves, recent news, the account state, and what all 4 rule-based bots are signaling. It then synthesizes everything and decides BUY, SELL, or HOLD on its own — no fixed formula. Same safety guardrails apply as the other bots.">claude_agent<span class="info-icon">ⓘ</span></span>
           </div>
           <div class="meta-row"><span>Schedule</span><span>Mon–Fri 8:30–14:30 CDT, hourly</span></div>
-          <div class="meta-row"><span>Last run</span><span>2026-07-29 16:30 UTC</span></div>
-          <div class="meta-row"><span>Total ticks logged</span><span>374</span></div>
-          <div class="meta-row"><span>Rolling P&amp;L</span><span><span class="pos">+$125.27</span></span></div>
-          <div class="meta-row"><span>Position cap</span><span>$20,000.00 · #1</span></div>
-          <div class="reason">Strategy says <strong>HOLD</strong> because AAPL is holding up better than the overall market, but with big earnings coming and signs of weakness in tech stocks, it&#x27;s smarter to keep our current profitable position rather than buy more at these high prices..</div>
+          <div class="meta-row"><span>Last run</span><span>2026-07-31 20:30 UTC</span></div>
+          <div class="meta-row"><span>Total ticks logged</span><span>392</span></div>
+          <div class="meta-row"><span>Rolling P&amp;L</span><span><span class="neg">−$317.79</span></span></div>
+          <div class="meta-row"><span>Position cap</span><span>$5,000.00 · #5</span></div>
+          <div class="reason">Strategy says <strong>HOLD</strong> because the market is closed right now — saving the agent&#x27;s budget for trading hours.</div>
         </div>
         
-        <div class="card bot-card signal-BUY">
+        <div class="card bot-card signal-SELL">
           <div class="label">STRC-Heartbeat
-            <span class="signal-pill signal-BUY">BUY</span>
+            <span class="signal-pill signal-SELL">SELL</span>
           </div>
           <div class="style">Heartbeat · STRC</div>
           <div class="meta-row"><span>Strategy</span>
             <span class="tooltip-target" data-tooltip="A proof-of-life heartbeat — not a real strategy. Every trading day it buys 2 shares of STRC at the open and sells 1 share at the close, regardless of price, news, or any signal. When the other bots are all in a holding pattern (most days), this one still trades, so you can see at a glance that the system is alive and the pipes are flowing.">strc_control<span class="info-icon">ⓘ</span></span>
           </div>
           <div class="meta-row"><span>Schedule</span><span>Mon–Fri 8:32 + 14:55 CDT</span></div>
-          <div class="meta-row"><span>Last run</span><span>2026-07-29 14:32 UTC</span></div>
-          <div class="meta-row"><span>Total ticks logged</span><span>109</span></div>
-          <div class="meta-row"><span>Rolling P&amp;L</span><span><span class="pos">+$40.22</span></span></div>
+          <div class="meta-row"><span>Last run</span><span>2026-07-31 20:55 UTC</span></div>
+          <div class="meta-row"><span>Total ticks logged</span><span>114</span></div>
+          <div class="meta-row"><span>Rolling P&amp;L</span><span><span class="pos">+$60.06</span></span></div>
           <div class="meta-row"><span>Position cap</span><span>$2,500.00 · fixed</span></div>
-          <div class="reason">Strategy says <strong>BUY</strong> because heartbeat bot bought at the open — same routine every trading day, regardless of price or news.</div>
+          <div class="reason">Strategy says <strong>SELL</strong> because heartbeat bot sold at the close — same routine every trading day, regardless of price or news.</div>
         </div>
         
         <div class="card bot-card signal-HOLD">
@@ -455,11 +455,11 @@ footer code {
             <span class="tooltip-target" data-tooltip="An options bot. Each week it sells a short-dated &#x27;put&#x27; option on Apple — someone pays us a premium for the right to sell us Apple shares at a set price. We pocket the premium. To protect against a big drop in Apple, we also hold a longer-dated put as insurance for ourselves. We close early if we&#x27;ve already captured 50% of the premium, or defensively if account losses approach 2%.">moneypress<span class="info-icon">ⓘ</span></span>
           </div>
           <div class="meta-row"><span>Schedule</span><span>Mon–Fri 8:36 CDT, hourly</span></div>
-          <div class="meta-row"><span>Last run</span><span>2026-07-29 16:36 UTC</span></div>
-          <div class="meta-row"><span>Total ticks logged</span><span>375</span></div>
+          <div class="meta-row"><span>Last run</span><span>2026-07-31 20:36 UTC</span></div>
+          <div class="meta-row"><span>Total ticks logged</span><span>393</span></div>
           <div class="meta-row"><span>Rolling P&amp;L</span><span>—</span></div>
           <div class="meta-row"><span>Position cap</span><span>— · fixed</span></div>
-          <div class="reason">Strategy says <strong>HOLD</strong> because the short put is still earning premium and the protective hedge is in place — nothing to do this tick.</div>
+          <div class="reason">Strategy says <strong>HOLD</strong> because outside US market trading hours.</div>
         </div>
         </div>
     </details>
@@ -476,41 +476,41 @@ footer code {
           <tbody>
         <tr>
           <td><strong>#1</strong></td>
-          <td>AAPL-Claude</td>
-          <td>AAPL</td>
-          <td class="pos">+$125.27</td>
+          <td>DIA-Trend</td>
+          <td>DIA</td>
+          <td class="pos">+$100.49</td>
           <td>$20,000.00</td>
         </tr>
         
         <tr>
           <td><strong>#2</strong></td>
-          <td>DIA-Trend</td>
-          <td>DIA</td>
-          <td class="pos">+$35.80</td>
+          <td>QQQ-RSI</td>
+          <td>QQQ</td>
+          <td class="pos">+$67.90</td>
           <td>$15,000.00</td>
         </tr>
         
         <tr>
           <td><strong>#3</strong></td>
-          <td>SPY-MA</td>
-          <td>SPY</td>
-          <td class="pos">+$8.30</td>
+          <td>IWM-BB</td>
+          <td>IWM</td>
+          <td class="neutral">+$0.00</td>
           <td>$10,000.00</td>
         </tr>
         
         <tr>
           <td><strong>#4</strong></td>
-          <td>IWM-BB</td>
-          <td>IWM</td>
-          <td class="neutral">+$0.00</td>
+          <td>SPY-MA</td>
+          <td>SPY</td>
+          <td class="neg">−$36.88</td>
           <td>$7,500.00</td>
         </tr>
         
         <tr>
           <td><strong>#5</strong></td>
-          <td>QQQ-RSI</td>
-          <td>QQQ</td>
-          <td class="neg">−$103.18</td>
+          <td>AAPL-Claude</td>
+          <td>AAPL</td>
+          <td class="neg">−$317.79</td>
           <td>$5,000.00</td>
         </tr>
         
@@ -518,14 +518,14 @@ footer code {
           <td><strong>fixed</strong></td>
           <td>STRC-Heartbeat</td>
           <td>STRC</td>
-          <td class="pos">+$40.22</td>
+          <td class="pos">+$60.06</td>
           <td>$2,500.00</td>
         </tr>
         </tbody>
         </table>
       </div>
       <p style="margin-top:8px;font-size:12px;color:var(--muted)">
-        Updated 2026-07-29 13:20 UTC · Strategy bots are re-ranked daily ~8:20 CDT by rolling P&amp;L · STRC heartbeat is fixed
+        Updated 2026-07-31 13:20 UTC · Strategy bots are re-ranked daily ~8:20 CDT by rolling P&amp;L · STRC heartbeat is fixed
       </p>
     </details>
     
@@ -540,63 +540,43 @@ footer code {
           </tr></thead>
           <tbody>
         <tr>
-          <td><strong>AAPL</strong></td>
-          <td>25</td>
-          <td>$330.01</td>
-          <td>$341.75</td>
-          <td>$8,543.75</td>
-          <td class="pos">+$293.53
-            (+3.56%)</td>
-        </tr>
-        
-        <tr>
-          <td><strong>AAPL260805P00332500</strong></td>
-          <td>-1</td>
-          <td>$3.60</td>
-          <td>$3.80</td>
-          <td>$-380.00</td>
-          <td class="neg">−$20.00
-            (-5.56%)</td>
-        </tr>
-        
-        <tr>
           <td><strong>AAPL260918P00310000</strong></td>
           <td>1</td>
           <td>$7.95</td>
-          <td>$4.10</td>
-          <td>$410.00</td>
-          <td class="neg">−$385.00
-            (-48.43%)</td>
+          <td>$11.45</td>
+          <td>$1,145.00</td>
+          <td class="pos">+$350.00
+            (+44.02%)</td>
         </tr>
         
         <tr>
           <td><strong>DIA</strong></td>
           <td>20</td>
           <td>$515.51</td>
-          <td>$519.30</td>
-          <td>$10,386.00</td>
-          <td class="pos">+$75.86
-            (+0.74%)</td>
+          <td>$524.32</td>
+          <td>$10,486.40</td>
+          <td class="pos">+$176.26
+            (+1.71%)</td>
         </tr>
         
         <tr>
           <td><strong>QQQ</strong></td>
           <td>10</td>
           <td>$684.76</td>
-          <td>$670.00</td>
-          <td>$6,700.05</td>
-          <td class="neg">−$147.53
-            (-2.15%)</td>
+          <td>$687.99</td>
+          <td>$6,879.90</td>
+          <td class="pos">+$32.32
+            (+0.47%)</td>
         </tr>
         
         <tr>
           <td><strong>STRC</strong></td>
           <td>27</td>
-          <td>$87.30</td>
-          <td>$88.41</td>
-          <td>$2,387.07</td>
-          <td class="pos">+$29.97
-            (+1.27%)</td>
+          <td>$86.61</td>
+          <td>$89.46</td>
+          <td>$2,415.42</td>
+          <td class="pos">+$76.85
+            (+3.29%)</td>
         </tr>
         </tbody>
         </table>
@@ -605,8 +585,8 @@ footer code {
     
     
     <details class="section">
-      <summary><h2>Today's Activity (2026-07-29)</h2></summary>
-      <div class="timeline"><div class="timeline-item"><span class="ts">16:36:02 UTC</span><span class="bot">AAPL-Moneypress</span><span>—</span><span class="signal-pill signal-HOLD">tick</span></div><div class="timeline-item"><span class="ts">16:36:02 UTC</span><span class="bot">AAPL-Moneypress</span><span>strategy says HOLD</span><span class="signal-pill signal-HOLD">skip</span></div><div class="timeline-item"><span class="ts">16:30:45 UTC</span><span class="bot">AAPL-Claude</span><span>strategy says HOLD</span><span class="signal-pill signal-HOLD">skip</span></div><div class="timeline-item"><span class="ts">16:30:45 UTC</span><span class="bot">AAPL-Claude</span><span>—</span><span class="signal-pill signal-HOLD">tick</span></div><div class="timeline-item"><span class="ts">15:36:03 UTC</span><span class="bot">AAPL-Moneypress</span><span>—</span><span class="signal-pill signal-HOLD">tick</span></div><div class="timeline-item"><span class="ts">15:36:03 UTC</span><span class="bot">AAPL-Moneypress</span><span>strategy says HOLD</span><span class="signal-pill signal-HOLD">skip</span></div><div class="timeline-item"><span class="ts">15:30:33 UTC</span><span class="bot">AAPL-Claude</span><span>—</span><span class="signal-pill signal-HOLD">tick</span></div><div class="timeline-item"><span class="ts">15:30:33 UTC</span><span class="bot">AAPL-Claude</span><span>strategy says HOLD</span><span class="signal-pill signal-HOLD">skip</span></div><div class="timeline-item"><span class="ts">14:36:03 UTC</span><span class="bot">AAPL-Moneypress</span><span>—</span><span class="signal-pill signal-HOLD">option_orders</span></div><div class="timeline-item"><span class="ts">14:36:03 UTC</span><span class="bot">AAPL-Moneypress</span><span>—</span><span class="signal-pill signal-HOLD">tick</span></div><div class="timeline-item"><span class="ts">14:35:02 UTC</span><span class="bot">DIA-Trend</span><span>—</span><span class="signal-pill signal-BUY">order</span></div><div class="timeline-item"><span class="ts">14:35:02 UTC</span><span class="bot">DIA-Trend</span><span>—</span><span class="signal-pill signal-HOLD">tick</span></div><div class="timeline-item"><span class="ts">14:34:02 UTC</span><span class="bot">IWM-BB</span><span>—</span><span class="signal-pill signal-HOLD">tick</span></div><div class="timeline-item"><span class="ts">14:34:02 UTC</span><span class="bot">IWM-BB</span><span>strategy says HOLD</span><span class="signal-pill signal-HOLD">skip</span></div><div class="timeline-item"><span class="ts">14:33:02 UTC</span><span class="bot">QQQ-RSI</span><span>—</span><span class="signal-pill signal-HOLD">tick</span></div></div>
+      <summary><h2>Today's Activity (2026-08-01)</h2></summary>
+      <div class="timeline"><p class="empty">No activity logged today yet.</p></div>
     </details>
     
     
@@ -615,22 +595,22 @@ footer code {
       <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr));margin-bottom:12px">
         <div class="card metric">
           <span class="label">Base value</span>
-          <span class="value">$97,444.58</span>
+          <span class="value">$97,856.79</span>
         </div>
         <div class="card metric">
           <span class="label">Current equity</span>
-          <span class="value">$98,349.12</span>
+          <span class="value">$95,671.14</span>
         </div>
         <div class="card metric">
           <span class="label">Total P&amp;L</span>
-          <span class="value pos">+$904.54</span>
-          <span class="sub pos">+0.93%</span>
+          <span class="value neg">−$2,185.65</span>
+          <span class="sub neg">-2.23%</span>
         </div>
       </div>
       <div class="chart-wrap"><canvas id="equityChart"></canvas></div>
       <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
       <script>
-        const data = {"labels": ["06/30", "07/01", "07/02", "07/03", "07/07", "07/08", "07/09", "07/10", "07/11", "07/14", "07/15", "07/16", "07/17", "07/18", "07/21", "07/22", "07/23", "07/24", "07/25", "07/28", "07/29"], "equity": [97826.43, 97856.79, 97907.26, 97927.45, 97998.21, 97884.11, 97891.62, 97945.8, 97991.21, 97977.23, 98009.16, 98210.46, 98235.35, 98139.25, 97964.27, 98162.49, 98082.32, 97645.55, 98154.56, 98139.87, 98349.12]};
+        const data = {"labels": ["07/02", "07/03", "07/07", "07/08", "07/09", "07/10", "07/11", "07/14", "07/15", "07/16", "07/17", "07/18", "07/21", "07/22", "07/23", "07/24", "07/25", "07/28", "07/29", "07/30", "07/31", "08/01"], "equity": [97907.26, 97927.45, 97998.21, 97884.11, 97891.62, 97945.8, 97991.21, 97977.23, 98009.16, 98210.46, 98235.35, 98139.25, 97964.27, 98162.49, 98082.32, 97645.55, 98154.56, 98139.87, 98349.12, 98312.61, 97984.23, 95671.14]};
         const ctx = document.getElementById("equityChart").getContext("2d");
         const gradient = ctx.createLinearGradient(0, 0, 0, 280);
         gradient.addColorStop(0, "rgba(79,70,229,0.25)");
@@ -693,92 +673,92 @@ footer code {
           </tr></thead>
           <tbody>
         <tr>
-          <td>2026-07-29 14:36</td>
-          <td><strong>AAPL260805P00332500</strong></td>
-          <td>SELL</td>
-          <td>1</td>
-          <td>$3.60</td>
-          <td>FILLED</td>
-        </tr>
-        
-        <tr>
-          <td>2026-07-29 14:36</td>
-          <td><strong>AAPL260731P00327500</strong></td>
+          <td>2026-07-31 18:36</td>
+          <td><strong>AAPL260803P00297500</strong></td>
           <td>BUY</td>
           <td>1</td>
-          <td>$1.57</td>
+          <td>$1.37</td>
           <td>FILLED</td>
         </tr>
         
         <tr>
-          <td>2026-07-29 14:35</td>
-          <td><strong>SPY</strong></td>
-          <td>SELL</td>
-          <td>5</td>
-          <td>$735.23</td>
-          <td>FILLED</td>
-        </tr>
-        
-        <tr>
-          <td>2026-07-29 14:35</td>
-          <td><strong>DIA</strong></td>
-          <td>BUY</td>
-          <td>5</td>
-          <td>$518.97</td>
-          <td>FILLED</td>
-        </tr>
-        
-        <tr>
-          <td>2026-07-29 14:35</td>
-          <td><strong>DIA</strong></td>
-          <td>BUY</td>
-          <td>5</td>
-          <td>$518.89</td>
-          <td>FILLED</td>
-        </tr>
-        
-        <tr>
-          <td>2026-07-29 14:32</td>
-          <td><strong>SPY</strong></td>
-          <td>SELL</td>
-          <td>5</td>
-          <td>$735.20</td>
-          <td>FILLED</td>
-        </tr>
-        
-        <tr>
-          <td>2026-07-27 19:55</td>
-          <td><strong>STRC</strong></td>
+          <td>2026-07-31 17:36</td>
+          <td><strong>AAPL260803P00297500</strong></td>
           <td>SELL</td>
           <td>1</td>
-          <td>$88.40</td>
+          <td>$1.51</td>
           <td>FILLED</td>
         </tr>
         
         <tr>
-          <td>2026-07-27 14:31</td>
+          <td>2026-07-31 17:36</td>
+          <td><strong>AAPL260805P00295000</strong></td>
+          <td>BUY</td>
+          <td>1</td>
+          <td>$1.86</td>
+          <td>FILLED</td>
+        </tr>
+        
+        <tr>
+          <td>2026-07-31 16:36</td>
+          <td><strong>AAPL260805P00295000</strong></td>
+          <td>SELL</td>
+          <td>1</td>
+          <td>$2.07</td>
+          <td>FILLED</td>
+        </tr>
+        
+        <tr>
+          <td>2026-07-31 16:36</td>
+          <td><strong>AAPL260810P00295000</strong></td>
+          <td>BUY</td>
+          <td>2</td>
+          <td>$3.70</td>
+          <td>FILLED</td>
+        </tr>
+        
+        <tr>
+          <td>2026-07-31 14:36</td>
+          <td><strong>AAPL260810P00295000</strong></td>
+          <td>SELL</td>
+          <td>1</td>
+          <td>$2.55</td>
+          <td>FILLED</td>
+        </tr>
+        
+        <tr>
+          <td>2026-07-31 14:36</td>
+          <td><strong>AAPL260810P00295000</strong></td>
+          <td>SELL</td>
+          <td>1</td>
+          <td>$2.55</td>
+          <td>FILLED</td>
+        </tr>
+        
+        <tr>
+          <td>2026-07-31 14:30</td>
           <td><strong>AAPL</strong></td>
-          <td>BUY</td>
+          <td>SELL</td>
           <td>5</td>
-          <td>$337.55</td>
+          <td>$302.33</td>
           <td>FILLED</td>
         </tr>
         
         <tr>
-          <td>2026-07-27 13:36</td>
-          <td><strong>AAPL260731P00327500</strong></td>
-          <td>SELL</td>
+          <td>2026-07-31 13:36</td>
+          <td><strong>AAPL260805P00332500</strong></td>
+          <td>BUY</td>
           <td>1</td>
-          <td>$3.40</td>
+          <td>$32.15</td>
           <td>FILLED</td>
         </tr>
         
         <tr>
-          <td>2026-07-24 19:58</td>
-          <td><strong>STRC</strong></td>
+          <td>2026-07-31 13:30</td>
+          <td><strong>AAPL</strong></td>
           <td>SELL</td>
-          <td>1</td>
-          <td>$87.00</td>
+          <td>5</td>
+          <td>$301.48</td>
           <td>FILLED</td>
         </tr>
         </tbody>
@@ -791,7 +771,7 @@ footer code {
       <summary><h2>Risk Limits</h2></summary>
       <div class="caps-list"><div class="cap-row"><span class="cap-name">Max order size</span><span class="cap-value">5 shares per order</span></div><div class="cap-row"><span class="cap-name">Max position value (per symbol)</span><span class="cap-value">varies by bot — see Bot Allocations</span></div><div class="cap-row"><span class="cap-name">Max daily account loss (system-wide)</span><span class="cap-value">2.00%</span></div></div>
       <h3 class="subhead">Per-trade target $ (1 share × current price)</h3>
-      <div class="caps-list"><div class="cap-row"><span class="cap-name">SPY-MA: 1 share of SPY @ $735.17</span><span class="cap-value">$3,675.85 / trade</span></div><div class="cap-row"><span class="cap-name">QQQ-RSI: 1 share of QQQ @ $670.00</span><span class="cap-value">$3,350.03 / trade</span></div><div class="cap-row"><span class="cap-name">IWM-BB: 1 share of IWM @ $290.24</span><span class="cap-value">$1,451.20 / trade</span></div><div class="cap-row"><span class="cap-name">DIA-Trend: 1 share of DIA @ $519.30</span><span class="cap-value">$2,596.50 / trade</span></div><div class="cap-row"><span class="cap-name">AAPL-Claude: 1 share of AAPL @ $341.75</span><span class="cap-value">$1,708.75 / trade</span></div><div class="cap-row"><span class="cap-name">STRC-Heartbeat: 1 share of STRC @ $88.41</span><span class="cap-value">$442.05 / trade</span></div><div class="cap-row"><span class="cap-name">AAPL-Moneypress: 1 share of AAPL @ $341.75</span><span class="cap-value">$1,708.75 / trade</span></div></div>
+      <div class="caps-list"><div class="cap-row"><span class="cap-name">SPY-MA: 1 share of SPY @ $740.37</span><span class="cap-value">$3,701.85 / trade</span></div><div class="cap-row"><span class="cap-name">QQQ-RSI: 1 share of QQQ @ $687.99</span><span class="cap-value">$3,439.95 / trade</span></div><div class="cap-row"><span class="cap-name">IWM-BB: 1 share of IWM @ $289.83</span><span class="cap-value">$1,449.15 / trade</span></div><div class="cap-row"><span class="cap-name">DIA-Trend: 1 share of DIA @ $524.32</span><span class="cap-value">$2,621.60 / trade</span></div><div class="cap-row"><span class="cap-name">AAPL-Claude: 1 share of AAPL @ $308.73</span><span class="cap-value">$1,543.62 / trade</span></div><div class="cap-row"><span class="cap-name">STRC-Heartbeat: 1 share of STRC @ $89.46</span><span class="cap-value">$447.30 / trade</span></div><div class="cap-row"><span class="cap-name">AAPL-Moneypress: 1 share of AAPL @ $308.73</span><span class="cap-value">$1,543.62 / trade</span></div></div>
       <p style="margin-top:8px;font-size:12px;color:var(--muted)">
         To raise these later: edit <code>MAX_ORDER_QTY</code> and <code>MAX_POSITION_VALUE</code>
         in <code>guardrails.py</code>, commit, and the dashboard reflects the new values on next regenerate.
