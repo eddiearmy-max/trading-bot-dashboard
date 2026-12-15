@@ -314,7 +314,7 @@ footer code {
       <h1>Trading Bot Dashboard<span class="live-dot" aria-label="live" title="System is live"></span></h1>
       <div class="meta">
         <span class="badge">Paper Trading</span>
-        <span>Generated 2026-12-15 02:12:02</span>
+        <span>Generated 2026-12-15 03:11:51</span>
         <span class="sep">·</span>
         <span>Brokerage: <a href="https://app.alpaca.markets/paper/dashboard/overview" target="_blank">Alpaca Paper ↗</a></span>
       </div>
@@ -325,17 +325,17 @@ footer code {
       <div class="grid">
         <div class="card metric hero">
           <span class="label">Equity</span>
-          <span class="value">$94,395.37</span>
-          <span class="sub">Cash: $77,171.07</span>
+          <span class="value">$94,394.66</span>
+          <span class="sub">Cash: $77,171.01</span>
         </div>
         <div class="card metric">
           <span class="label">Day P&amp;L</span>
-          <span class="value neg">−$169.37</span>
-          <span class="sub neg">-0.18%</span>
+          <span class="value pos">+$31.30</span>
+          <span class="sub pos">+0.03%</span>
         </div>
         <div class="card metric">
           <span class="label">Buying Power</span>
-          <span class="value">$351,316.32</span>
+          <span class="value">$351,314.26</span>
           <span class="sub">2× margin on paper</span>
         </div>
         <div class="card metric">
@@ -543,10 +543,10 @@ footer code {
           <td><strong>AAPL</strong></td>
           <td>5</td>
           <td>$343.17</td>
-          <td>$333.38</td>
-          <td>$1,666.90</td>
-          <td class="neg">−$48.95
-            (-2.85%)</td>
+          <td>$332.77</td>
+          <td>$1,663.85</td>
+          <td class="neg">−$52.00
+            (-3.03%)</td>
         </tr>
         
         <tr>
@@ -573,10 +573,10 @@ footer code {
           <td><strong>QQQ</strong></td>
           <td>20</td>
           <td>$657.08</td>
-          <td>$636.87</td>
-          <td>$12,737.40</td>
-          <td class="neg">−$404.26
-            (-3.08%)</td>
+          <td>$636.99</td>
+          <td>$12,739.80</td>
+          <td class="neg">−$401.86
+            (-3.06%)</td>
         </tr>
         
         <tr>
@@ -609,18 +609,18 @@ footer code {
         </div>
         <div class="card metric">
           <span class="label">Current equity</span>
-          <span class="value">$94,564.74</span>
+          <span class="value">$94,363.36</span>
         </div>
         <div class="card metric">
           <span class="label">Total P&amp;L</span>
-          <span class="value neg">−$1,639.28</span>
-          <span class="sub neg">-1.70%</span>
+          <span class="value neg">−$1,840.66</span>
+          <span class="sub neg">-1.91%</span>
         </div>
       </div>
       <div class="chart-wrap"><canvas id="equityChart"></canvas></div>
       <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
       <script>
-        const data = {"labels": ["11/17", "11/18", "11/19", "11/20", "11/21", "11/24", "11/25", "11/26", "11/27", "12/01", "12/02", "12/03", "12/04", "12/05", "12/08", "12/09", "12/10", "12/11", "12/12"], "equity": [95898.05, 95715.65, 95627.18, 95332.88, 94686.04, 95206.81, 95030.83, 95021.83, 95432.3, 95560.0, 95808.34, 95820.61, 95744.34, 94993.55, 94909.41, 95056.76, 95224.06, 94468.95, 94564.74]};
+        const data = {"labels": ["11/17", "11/18", "11/19", "11/20", "11/21", "11/24", "11/25", "11/26", "11/27", "12/01", "12/02", "12/03", "12/04", "12/05", "12/08", "12/09", "12/10", "12/11", "12/12", "12/15"], "equity": [95898.05, 95715.65, 95627.18, 95332.88, 94686.04, 95206.81, 95030.83, 95021.83, 95432.3, 95560.0, 95808.34, 95820.61, 95744.34, 94993.55, 94909.41, 95056.76, 95224.06, 94468.95, 94564.74, 94363.36]};
         const ctx = document.getElementById("equityChart").getContext("2d");
         const gradient = ctx.createLinearGradient(0, 0, 0, 280);
         gradient.addColorStop(0, "rgba(79,70,229,0.25)");
@@ -781,7 +781,7 @@ footer code {
       <summary><h2>Risk Limits</h2></summary>
       <div class="caps-list"><div class="cap-row"><span class="cap-name">Max order size</span><span class="cap-value">5 shares per order</span></div><div class="cap-row"><span class="cap-name">Max position value (per symbol)</span><span class="cap-value">varies by bot — see Bot Allocations</span></div><div class="cap-row"><span class="cap-name">Max daily account loss (system-wide)</span><span class="cap-value">2.00%</span></div></div>
       <h3 class="subhead">Per-trade target $ (1 share × current price)</h3>
-      <div class="caps-list"><div class="cap-row"><span class="cap-name">SPY-MA: 1 share of SPY @ $709.98</span><span class="cap-value">$3,549.88 / trade</span></div><div class="cap-row"><span class="cap-name">QQQ-RSI: 1 share of QQQ @ $636.87</span><span class="cap-value">$3,184.35 / trade</span></div><div class="cap-row"><span class="cap-name">IWM-BB: 1 share of IWM @ $264.62</span><span class="cap-value">$1,323.10 / trade</span></div><div class="cap-row"><span class="cap-name">DIA-Trend: 1 share of DIA @ $490.93</span><span class="cap-value">$2,454.65 / trade</span></div><div class="cap-row"><span class="cap-name">AAPL-Claude: 1 share of AAPL @ $333.38</span><span class="cap-value">$1,666.90 / trade</span></div><div class="cap-row"><span class="cap-name">STRC-Heartbeat: 1 share of STRC @ $92.00</span><span class="cap-value">$460.00 / trade</span></div><div class="cap-row"><span class="cap-name">AAPL-Moneypress: 1 share of AAPL @ $333.38</span><span class="cap-value">$1,666.90 / trade</span></div></div>
+      <div class="caps-list"><div class="cap-row"><span class="cap-name">SPY-MA: 1 share of SPY @ $709.98</span><span class="cap-value">$3,549.88 / trade</span></div><div class="cap-row"><span class="cap-name">QQQ-RSI: 1 share of QQQ @ $636.99</span><span class="cap-value">$3,184.95 / trade</span></div><div class="cap-row"><span class="cap-name">IWM-BB: 1 share of IWM @ $264.62</span><span class="cap-value">$1,323.10 / trade</span></div><div class="cap-row"><span class="cap-name">DIA-Trend: 1 share of DIA @ $490.93</span><span class="cap-value">$2,454.65 / trade</span></div><div class="cap-row"><span class="cap-name">AAPL-Claude: 1 share of AAPL @ $332.77</span><span class="cap-value">$1,663.85 / trade</span></div><div class="cap-row"><span class="cap-name">STRC-Heartbeat: 1 share of STRC @ $92.00</span><span class="cap-value">$460.00 / trade</span></div><div class="cap-row"><span class="cap-name">AAPL-Moneypress: 1 share of AAPL @ $332.77</span><span class="cap-value">$1,663.85 / trade</span></div></div>
       <p style="margin-top:8px;font-size:12px;color:var(--muted)">
         To raise these later: edit <code>MAX_ORDER_QTY</code> and <code>MAX_POSITION_VALUE</code>
         in <code>guardrails.py</code>, commit, and the dashboard reflects the new values on next regenerate.
