@@ -314,7 +314,7 @@ footer code {
       <h1>Trading Bot Dashboard<span class="live-dot" aria-label="live" title="System is live"></span></h1>
       <div class="meta">
         <span class="badge">Paper Trading</span>
-        <span>Generated 2026-12-19 02:11:51</span>
+        <span>Generated 2026-12-19 03:11:51</span>
         <span class="sep">·</span>
         <span>Brokerage: <a href="https://app.alpaca.markets/paper/dashboard/overview" target="_blank">Alpaca Paper ↗</a></span>
       </div>
@@ -325,17 +325,17 @@ footer code {
       <div class="grid">
         <div class="card metric hero">
           <span class="label">Equity</span>
-          <span class="value">$95,629.83</span>
-          <span class="sub">Cash: $77,310.87</span>
+          <span class="value">$95,629.70</span>
+          <span class="sub">Cash: $77,310.74</span>
         </div>
         <div class="card metric">
           <span class="label">Day P&amp;L</span>
-          <span class="value pos">+$476.23</span>
-          <span class="sub pos">+0.50%</span>
+          <span class="value neutral">+$0.00</span>
+          <span class="sub neutral">+0.00%</span>
         </div>
         <div class="card metric">
           <span class="label">Buying Power</span>
-          <span class="value">$354,501.68</span>
+          <span class="value">$354,501.16</span>
           <span class="sub">2× margin on paper</span>
         </div>
         <div class="card metric">
@@ -599,18 +599,18 @@ footer code {
         </div>
         <div class="card metric">
           <span class="label">Current equity</span>
-          <span class="value">$95,153.60</span>
+          <span class="value">$95,629.70</span>
         </div>
         <div class="card metric">
           <span class="label">Total P&amp;L</span>
-          <span class="value neg">−$562.05</span>
-          <span class="sub neg">-0.59%</span>
+          <span class="value neg">−$85.95</span>
+          <span class="sub neg">-0.09%</span>
         </div>
       </div>
       <div class="chart-wrap"><canvas id="equityChart"></canvas></div>
       <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
       <script>
-        const data = {"labels": ["11/19", "11/20", "11/21", "11/24", "11/25", "11/26", "11/27", "12/01", "12/02", "12/03", "12/04", "12/05", "12/08", "12/09", "12/10", "12/11", "12/12", "12/15", "12/16", "12/17", "12/18"], "equity": [95627.18, 95332.88, 94686.04, 95206.81, 95030.83, 95021.83, 95432.3, 95560.0, 95808.34, 95820.61, 95744.34, 94993.55, 94909.41, 95056.76, 95224.06, 94468.95, 94564.74, 94363.36, 94361.75, 94310.64, 95153.6]};
+        const data = {"labels": ["11/19", "11/20", "11/21", "11/24", "11/25", "11/26", "11/27", "12/01", "12/02", "12/03", "12/04", "12/05", "12/08", "12/09", "12/10", "12/11", "12/12", "12/15", "12/16", "12/17", "12/18", "12/19"], "equity": [95627.18, 95332.88, 94686.04, 95206.81, 95030.83, 95021.83, 95432.3, 95560.0, 95808.34, 95820.61, 95744.34, 94993.55, 94909.41, 95056.76, 95224.06, 94468.95, 94564.74, 94363.36, 94361.75, 94310.64, 95153.6, 95629.7]};
         const ctx = document.getElementById("equityChart").getContext("2d");
         const gradient = ctx.createLinearGradient(0, 0, 0, 280);
         gradient.addColorStop(0, "rgba(79,70,229,0.25)");
