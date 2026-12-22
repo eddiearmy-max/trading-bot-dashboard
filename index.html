@@ -314,7 +314,7 @@ footer code {
       <h1>Trading Bot Dashboard<span class="live-dot" aria-label="live" title="System is live"></span></h1>
       <div class="meta">
         <span class="badge">Paper Trading</span>
-        <span>Generated 2026-12-22 10:11:51</span>
+        <span>Generated 2026-12-22 11:11:51</span>
         <span class="sep">·</span>
         <span>Brokerage: <a href="https://app.alpaca.markets/paper/dashboard/overview" target="_blank">Alpaca Paper ↗</a></span>
       </div>
@@ -325,17 +325,17 @@ footer code {
       <div class="grid">
         <div class="card metric hero">
           <span class="label">Equity</span>
-          <span class="value">$95,399.96</span>
+          <span class="value">$95,376.91</span>
           <span class="sub">Cash: $77,585.61</span>
         </div>
         <div class="card metric">
           <span class="label">Day P&amp;L</span>
-          <span class="value neg">−$242.91</span>
-          <span class="sub neg">-0.25%</span>
+          <span class="value neg">−$265.96</span>
+          <span class="sub neg">-0.28%</span>
         </div>
         <div class="card metric">
           <span class="label">Buying Power</span>
-          <span class="value">$344,050.96</span>
+          <span class="value">$343,980.72</span>
           <span class="sub">2× margin on paper</span>
         </div>
         <div class="card metric">
@@ -446,20 +446,20 @@ footer code {
           <div class="reason">Strategy says <strong>BUY</strong> because heartbeat bot bought at the open — same routine every trading day, regardless of price or news.</div>
         </div>
         
-        <div class="card bot-card signal-OPTION_ORDERS">
+        <div class="card bot-card signal-HOLD">
           <div class="label">AAPL-Moneypress
-            <span class="signal-pill signal-OPTION_ORDERS">OPTIONS</span>
+            <span class="signal-pill signal-HOLD">HOLD</span>
           </div>
           <div class="style">Options (premium-selling) · AAPL</div>
           <div class="meta-row"><span>Strategy</span>
             <span class="tooltip-target" data-tooltip="An options bot. Each week it sells a short-dated &#x27;put&#x27; option on Apple — someone pays us a premium for the right to sell us Apple shares at a set price. We pocket the premium. To protect against a big drop in Apple, we also hold a longer-dated put as insurance for ourselves. We close early if we&#x27;ve already captured 50% of the premium, or defensively if account losses approach 2%.">moneypress<span class="info-icon">ⓘ</span></span>
           </div>
           <div class="meta-row"><span>Schedule</span><span>Mon–Fri 8:36 CDT, hourly</span></div>
-          <div class="meta-row"><span>Last run</span><span>2026-12-22 15:36 UTC</span></div>
-          <div class="meta-row"><span>Total ticks logged</span><span>1020</span></div>
+          <div class="meta-row"><span>Last run</span><span>2026-12-22 16:36 UTC</span></div>
+          <div class="meta-row"><span>Total ticks logged</span><span>1021</span></div>
           <div class="meta-row"><span>Rolling P&amp;L</span><span>—</span></div>
           <div class="meta-row"><span>Position cap</span><span>— · fixed</span></div>
-          <div class="reason">Strategy says <strong>OPTION_ORDERS</strong> because the short put has already given us 55% of its premium — closing now to lock in the gain.</div>
+          <div class="reason">Strategy says <strong>HOLD</strong> because the short put is still earning premium and the protective hedge is in place — nothing to do this tick.</div>
         </div>
         </div>
     </details>
@@ -543,50 +543,50 @@ footer code {
           <td><strong>AAPL</strong></td>
           <td>5</td>
           <td>$343.17</td>
-          <td>$341.48</td>
-          <td>$1,707.38</td>
-          <td class="neg">−$8.47
-            (-0.49%)</td>
+          <td>$341.64</td>
+          <td>$1,708.20</td>
+          <td class="neg">−$7.65
+            (-0.45%)</td>
         </tr>
         
         <tr>
           <td><strong>AAPL261231P00337500</strong></td>
           <td>-1</td>
           <td>$1.95</td>
-          <td>$2.71</td>
-          <td>$-271.00</td>
-          <td class="neg">−$76.00
-            (-38.97%)</td>
+          <td>$2.65</td>
+          <td>$-265.00</td>
+          <td class="neg">−$70.00
+            (-35.90%)</td>
         </tr>
         
         <tr>
           <td><strong>AAPL270219P00310000</strong></td>
           <td>1</td>
           <td>$8.65</td>
-          <td>$4.25</td>
-          <td>$425.00</td>
-          <td class="neg">−$440.00
-            (-50.87%)</td>
+          <td>$4.20</td>
+          <td>$420.00</td>
+          <td class="neg">−$445.00
+            (-51.44%)</td>
         </tr>
         
         <tr>
           <td><strong>QQQ</strong></td>
           <td>20</td>
           <td>$657.08</td>
-          <td>$665.97</td>
-          <td>$13,319.39</td>
-          <td class="pos">+$177.73
-            (+1.35%)</td>
+          <td>$664.64</td>
+          <td>$13,292.90</td>
+          <td class="pos">+$151.24
+            (+1.15%)</td>
         </tr>
         
         <tr>
           <td><strong>STRC</strong></td>
           <td>27</td>
           <td>$97.02</td>
-          <td>$97.54</td>
-          <td>$2,633.58</td>
-          <td class="pos">+$14.17
-            (+0.54%)</td>
+          <td>$97.60</td>
+          <td>$2,635.20</td>
+          <td class="pos">+$15.79
+            (+0.60%)</td>
         </tr>
         </tbody>
         </table>
@@ -596,7 +596,7 @@ footer code {
     
     <details class="section">
       <summary><h2>Today's Activity (2026-12-22)</h2></summary>
-      <div class="timeline"><div class="timeline-item"><span class="ts">15:36:03 UTC</span><span class="bot">AAPL-Moneypress</span><span>—</span><span class="signal-pill signal-HOLD">option_orders</span></div><div class="timeline-item"><span class="ts">15:36:03 UTC</span><span class="bot">AAPL-Moneypress</span><span>—</span><span class="signal-pill signal-HOLD">tick</span></div><div class="timeline-item"><span class="ts">15:35:03 UTC</span><span class="bot">DIA-Trend</span><span>—</span><span class="signal-pill signal-HOLD">tick</span></div><div class="timeline-item"><span class="ts">15:35:03 UTC</span><span class="bot">DIA-Trend</span><span>strategy says HOLD</span><span class="signal-pill signal-HOLD">skip</span></div><div class="timeline-item"><span class="ts">15:34:02 UTC</span><span class="bot">IWM-BB</span><span>—</span><span class="signal-pill signal-HOLD">tick</span></div><div class="timeline-item"><span class="ts">15:34:02 UTC</span><span class="bot">IWM-BB</span><span>strategy says HOLD</span><span class="signal-pill signal-HOLD">skip</span></div><div class="timeline-item"><span class="ts">15:33:02 UTC</span><span class="bot">QQQ-RSI</span><span>—</span><span class="signal-pill signal-HOLD">tick</span></div><div class="timeline-item"><span class="ts">15:33:02 UTC</span><span class="bot">QQQ-RSI</span><span>strategy says HOLD</span><span class="signal-pill signal-HOLD">skip</span></div><div class="timeline-item"><span class="ts">15:32:02 UTC</span><span class="bot">SPY-MA</span><span>—</span><span class="signal-pill signal-HOLD">tick</span></div><div class="timeline-item"><span class="ts">15:32:02 UTC</span><span class="bot">SPY-MA</span><span>strategy says HOLD</span><span class="signal-pill signal-HOLD">skip</span></div><div class="timeline-item"><span class="ts">15:32:02 UTC</span><span class="bot">STRC-Heartbeat</span><span>—</span><span class="signal-pill signal-HOLD">tick</span></div><div class="timeline-item"><span class="ts">15:32:02 UTC</span><span class="bot">STRC-Heartbeat</span><span>guardrail blocked</span><span class="signal-pill signal-HOLD">skip</span></div></div>
+      <div class="timeline"><div class="timeline-item"><span class="ts">16:36:03 UTC</span><span class="bot">AAPL-Moneypress</span><span>—</span><span class="signal-pill signal-HOLD">tick</span></div><div class="timeline-item"><span class="ts">16:36:03 UTC</span><span class="bot">AAPL-Moneypress</span><span>strategy says HOLD</span><span class="signal-pill signal-HOLD">skip</span></div><div class="timeline-item"><span class="ts">15:36:03 UTC</span><span class="bot">AAPL-Moneypress</span><span>—</span><span class="signal-pill signal-HOLD">option_orders</span></div><div class="timeline-item"><span class="ts">15:36:03 UTC</span><span class="bot">AAPL-Moneypress</span><span>—</span><span class="signal-pill signal-HOLD">tick</span></div><div class="timeline-item"><span class="ts">15:35:03 UTC</span><span class="bot">DIA-Trend</span><span>—</span><span class="signal-pill signal-HOLD">tick</span></div><div class="timeline-item"><span class="ts">15:35:03 UTC</span><span class="bot">DIA-Trend</span><span>strategy says HOLD</span><span class="signal-pill signal-HOLD">skip</span></div><div class="timeline-item"><span class="ts">15:34:02 UTC</span><span class="bot">IWM-BB</span><span>—</span><span class="signal-pill signal-HOLD">tick</span></div><div class="timeline-item"><span class="ts">15:34:02 UTC</span><span class="bot">IWM-BB</span><span>strategy says HOLD</span><span class="signal-pill signal-HOLD">skip</span></div><div class="timeline-item"><span class="ts">15:33:02 UTC</span><span class="bot">QQQ-RSI</span><span>—</span><span class="signal-pill signal-HOLD">tick</span></div><div class="timeline-item"><span class="ts">15:33:02 UTC</span><span class="bot">QQQ-RSI</span><span>strategy says HOLD</span><span class="signal-pill signal-HOLD">skip</span></div><div class="timeline-item"><span class="ts">15:32:02 UTC</span><span class="bot">SPY-MA</span><span>—</span><span class="signal-pill signal-HOLD">tick</span></div><div class="timeline-item"><span class="ts">15:32:02 UTC</span><span class="bot">SPY-MA</span><span>strategy says HOLD</span><span class="signal-pill signal-HOLD">skip</span></div><div class="timeline-item"><span class="ts">15:32:02 UTC</span><span class="bot">STRC-Heartbeat</span><span>—</span><span class="signal-pill signal-HOLD">tick</span></div><div class="timeline-item"><span class="ts">15:32:02 UTC</span><span class="bot">STRC-Heartbeat</span><span>guardrail blocked</span><span class="signal-pill signal-HOLD">skip</span></div></div>
     </details>
     
     
@@ -781,7 +781,7 @@ footer code {
       <summary><h2>Risk Limits</h2></summary>
       <div class="caps-list"><div class="cap-row"><span class="cap-name">Max order size</span><span class="cap-value">5 shares per order</span></div><div class="cap-row"><span class="cap-name">Max position value (per symbol)</span><span class="cap-value">varies by bot — see Bot Allocations</span></div><div class="cap-row"><span class="cap-name">Max daily account loss (system-wide)</span><span class="cap-value">2.00%</span></div></div>
       <h3 class="subhead">Per-trade target $ (1 share × current price)</h3>
-      <div class="caps-list"><div class="cap-row"><span class="cap-name">SPY-MA: 1 share of SPY @ $728.52</span><span class="cap-value">$3,642.62 / trade</span></div><div class="cap-row"><span class="cap-name">QQQ-RSI: 1 share of QQQ @ $665.97</span><span class="cap-value">$3,329.85 / trade</span></div><div class="cap-row"><span class="cap-name">IWM-BB: 1 share of IWM @ $266.44</span><span class="cap-value">$1,332.20 / trade</span></div><div class="cap-row"><span class="cap-name">DIA-Trend: 1 share of DIA @ $497.37</span><span class="cap-value">$2,486.82 / trade</span></div><div class="cap-row"><span class="cap-name">AAPL-Claude: 1 share of AAPL @ $341.48</span><span class="cap-value">$1,707.38 / trade</span></div><div class="cap-row"><span class="cap-name">STRC-Heartbeat: 1 share of STRC @ $97.54</span><span class="cap-value">$487.70 / trade</span></div><div class="cap-row"><span class="cap-name">AAPL-Moneypress: 1 share of AAPL @ $341.48</span><span class="cap-value">$1,707.38 / trade</span></div></div>
+      <div class="caps-list"><div class="cap-row"><span class="cap-name">SPY-MA: 1 share of SPY @ $728.52</span><span class="cap-value">$3,642.62 / trade</span></div><div class="cap-row"><span class="cap-name">QQQ-RSI: 1 share of QQQ @ $664.64</span><span class="cap-value">$3,323.22 / trade</span></div><div class="cap-row"><span class="cap-name">IWM-BB: 1 share of IWM @ $266.44</span><span class="cap-value">$1,332.20 / trade</span></div><div class="cap-row"><span class="cap-name">DIA-Trend: 1 share of DIA @ $497.37</span><span class="cap-value">$2,486.82 / trade</span></div><div class="cap-row"><span class="cap-name">AAPL-Claude: 1 share of AAPL @ $341.64</span><span class="cap-value">$1,708.20 / trade</span></div><div class="cap-row"><span class="cap-name">STRC-Heartbeat: 1 share of STRC @ $97.60</span><span class="cap-value">$488.00 / trade</span></div><div class="cap-row"><span class="cap-name">AAPL-Moneypress: 1 share of AAPL @ $341.64</span><span class="cap-value">$1,708.20 / trade</span></div></div>
       <p style="margin-top:8px;font-size:12px;color:var(--muted)">
         To raise these later: edit <code>MAX_ORDER_QTY</code> and <code>MAX_POSITION_VALUE</code>
         in <code>guardrails.py</code>, commit, and the dashboard reflects the new values on next regenerate.
