@@ -314,7 +314,7 @@ footer code {
       <h1>Trading Bot Dashboard<span class="live-dot" aria-label="live" title="System is live"></span></h1>
       <div class="meta">
         <span class="badge">Paper Trading</span>
-        <span>Generated 2027-01-01 02:11:50</span>
+        <span>Generated 2027-01-01 03:11:50</span>
         <span class="sep">·</span>
         <span>Brokerage: <a href="https://app.alpaca.markets/paper/dashboard/overview" target="_blank">Alpaca Paper ↗</a></span>
       </div>
@@ -330,8 +330,8 @@ footer code {
         </div>
         <div class="card metric">
           <span class="label">Day P&amp;L</span>
-          <span class="value neg">−$358.20</span>
-          <span class="sub neg">-0.37%</span>
+          <span class="value neg">−$22.00</span>
+          <span class="sub neg">-0.02%</span>
         </div>
         <div class="card metric">
           <span class="label">Buying Power</span>
@@ -619,18 +619,18 @@ footer code {
         </div>
         <div class="card metric">
           <span class="label">Current equity</span>
-          <span class="value">$95,616.60</span>
+          <span class="value">$95,280.40</span>
         </div>
         <div class="card metric">
           <span class="label">Total P&amp;L</span>
-          <span class="value pos">+$56.60</span>
-          <span class="sub pos">+0.06%</span>
+          <span class="value neg">−$279.60</span>
+          <span class="sub neg">-0.29%</span>
         </div>
       </div>
       <div class="chart-wrap"><canvas id="equityChart"></canvas></div>
       <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
       <script>
-        const data = {"labels": ["12/02", "12/03", "12/04", "12/05", "12/08", "12/09", "12/10", "12/11", "12/12", "12/15", "12/16", "12/17", "12/18", "12/19", "12/22", "12/23", "12/24", "12/24", "12/29", "12/30", "12/31"], "equity": [95808.34, 95820.61, 95744.34, 94993.55, 94909.41, 95056.76, 95224.06, 94468.95, 94564.74, 94363.36, 94361.75, 94310.64, 95153.6, 95629.7, 95642.87, 95521.76, 95736.31, 95869.09, 95834.32, 95797.94, 95616.6]};
+        const data = {"labels": ["12/02", "12/03", "12/04", "12/05", "12/08", "12/09", "12/10", "12/11", "12/12", "12/15", "12/16", "12/17", "12/18", "12/19", "12/22", "12/23", "12/24", "12/24", "12/29", "12/30", "12/31", "01/01"], "equity": [95808.34, 95820.61, 95744.34, 94993.55, 94909.41, 95056.76, 95224.06, 94468.95, 94564.74, 94363.36, 94361.75, 94310.64, 95153.6, 95629.7, 95642.87, 95521.76, 95736.31, 95869.09, 95834.32, 95797.94, 95616.6, 95280.4]};
         const ctx = document.getElementById("equityChart").getContext("2d");
         const gradient = ctx.createLinearGradient(0, 0, 0, 280);
         gradient.addColorStop(0, "rgba(79,70,229,0.25)");
